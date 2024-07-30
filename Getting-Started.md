@@ -1,7 +1,3 @@
----
-sidebar_position: 2
----
-
 # Getting Started
 
 This guide will help you get started with `p5.asciify` by showing you how to install the library and use it in your [`p5.js`](https://p5js.org/) projects.
