@@ -22,7 +22,7 @@ I would love to see your creations using `p5.asciify`! Feel free to tag me on so
 
 *Special thanks to [`@davepagurek`](https://github.com/davepagurek) for helping me learn how to create a p5.js addon library! (✿◠‿◠)*
 
-## Features
+# Features
 
 `p5.asciify` features a customizable rendering pipeline which is being executed every time the user's `draw()` function is finished, currently consisting of optional effect shaders being applied before and after the ASCII conversion, as well as brightness- and edge-based ASCII conversion.
 
@@ -36,18 +36,18 @@ TODO!
 </details>
 
 
-### ASCII Conversion
+## ASCII Conversion
 
 `p5.asciify` currently offers two different ASCII conversion methods, brightness-based and edge-based, each with its own set of parameters that can be adjusted to achieve the desired visual effect. The ASCII conversion is done using shaders, which allows for real-time conversion of the main [`WebGL`](https://en.wikipedia.org/wiki/WebGL) canvas into a grid of ASCII characters.
 
-#### Shared settings
+### Shared settings
 
 | Setting          | Description                                                                                          |
 |------------------|------------------------------------------------------------------------------------------------------|
 | **`font`**         | The font used for the ASCII conversion.                                                              |
 | **`fontSize`**     | The size of the font used for the ASCII conversion.                                                  |
 
-#### Common settings
+### Common settings
 
 Both edge-based and brightness-based ASCII conversions have these parameters. However, they are not shared and can be set individually for each ASCII conversion shader.
 
@@ -62,18 +62,18 @@ Both edge-based and brightness-based ASCII conversions have these parameters. Ho
 | **`invertMode`**   | A mode used for swapping the character and background colors.                                       |
 | **`rotationAngle`** | Rotate the ASCII characters by a specified angle.                                                   |
 
-#### Edge-based conversion settings
+### Edge-based conversion settings
 
 | Setting          | Description                                                                                          |
 |------------------|------------------------------------------------------------------------------------------------------|
 | **`sobelThreshold`** | The threshold used for the Sobel edge detection algorithm.                                           |
 | **`sampleThreshold`** | The threshold used for sampling the sobel filter output to a smaller size.
 
-### Pre- and Post-Effect Shaders
+## Pre- and Post-Effect Shaders
 
 To apply effects before and after the ASCII conversion, `p5.asciify` provides a set of effect shaders that can be called anywhere inside the sketches `setup()` function and `draw()` loop. Each effect shader has its own set of parameters that can be adjusted freely, allowing for a wide range of visual effects to be applied before and after the ASCII conversion.
 
-#### Currently available effect shaders
+### Currently available effect shaders
 | Effect                | Description                                                                                          |
 |-----------------------|-------------------------------------------------------------------------------------------------|
 | **`brightness`**        | Adjusts the brightness of the image.                                                                 |
