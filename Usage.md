@@ -4,7 +4,9 @@ Similar to [`p5.js`](https://p5js.org/), `p5.asciify` provides global functions 
 
 <hr/>
 
-### `loadAsciiFont(font | fontPath): void`
+### `loadAsciiFont()`
+
+`loadAsciiFont(font | fontPath): void`
 
 Loads a custom font for the ASCII conversion. The font can be either a [`p5.Font`](https://p5js.org/reference/#/p5.Font) object or a path to a font file.
 
@@ -17,6 +19,7 @@ Loads a custom font for the ASCII conversion. The font can be either a [`p5.Font
 #### Parameters
 
 - **font**: `p5.Font` - A p5.Font object.
+- or
 - **fontPath**: `string` - A path to a font file.
 
 #### Usage Context
@@ -50,7 +53,9 @@ function draw() {
 
 <hr/>
 
-### `setAsciiOptions(options): void`
+### `setAsciiOptions()`
+
+`setAsciiOptions(options): void`
 
 Sets the global options for the ASCII conversion.
 
