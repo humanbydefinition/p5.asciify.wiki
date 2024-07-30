@@ -39,20 +39,24 @@ Alternatively, the library can be imported directly from a CDN like [**jsDelivr*
 <script src="https://cdn.jsdelivr.net/npm/p5.asciify@0.0.9/dist/p5.asciify.min.js"></script>
 ```
 
-> [!TIP]
-> To capture a canvas with libraries like [`p5.capture`](https://github.com/tapioca24/p5.capture) and `p5.asciify` applied, make sure to import them **after** `p5.asciify` to ensure the correct rendering order.
->
-> ```html
-> <!-- Import p5.js before p5.asciify -->
-> <script src="https://cdn.jsdelivr.net/npm/p5@1.9.4/lib/p5.js"></script>
->
-> <!-- Import p5.asciify after p5.js -->
-> <script src="https://cdn.jsdelivr.net/npm/p5.asciify@0.0.9/dist/p5.asciify.min.js"></script>
->
-> <!-- Import p5.capture after p5.asciify -->
-> <script src="https://cdn.jsdelivr.net/npm/p5.capture@1.4.1/dist/p5.capture.umd.min.js"></script>
-> ```
+:::tip
 
-At this point, when imported correctly, the [`p5.js`](https://p5js.org/) canvas in `WEBGL` mode should already be converted into a grid of ASCII characters with the default settings applied!  
-(｡◕‿‿◕｡)
+To capture a canvas with libraries like [`p5.capture`](https://github.com/tapioca24/p5.capture) and `p5.asciify` applied, make sure to import them <u>after</u> `p5.asciify` to ensure the correct rendering order.
 
+```html	
+<!-- Import p5.js before p5.asciify -->
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.4/lib/p5.js"></script>
+
+<!-- Import p5.asciify after p5.js -->
+<script src="https://cdn.jsdelivr.net/npm/p5.asciify@0.0.9/dist/p5.asciify.min.js"></script>
+
+<!-- Import p5.capture after p5.asciify -->
+ <script src="https://cdn.jsdelivr.net/npm/p5.capture@1.4.1/dist/p5.capture.umd.min.js"></script>
+
+```
+
+:::
+
+At this point, when imported correctly, the [`p5.js`](https://p5js.org/) canvas in `WEBGL` mode should already be converted into a grid of ASCII characters with the default settings applied! (｡◕‿‿◕｡)
+
+To dive deeper and start creating your own amazing visualizations with `p5.asciify`, check out the [`Usage`](/docs/usage) section to learn how to customize the ASCII conversion and apply various effects to your sketches! You'll find step-by-step instructions and examples on how to effectively use `p5.asciify` in your projects. 
