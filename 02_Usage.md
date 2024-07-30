@@ -353,5 +353,5 @@ Congratulations! You've mastered the basics of `p5.asciify`! Now you're ready to
 Happy coding! (｡◕‿‿◕｡)
 
 > [!TIP]
-> To get started with some awesome free textmode/pixel fonts that work well with `p5.asciify`, make sure to check out the `Resources` section for a list of recommended fonts.
+> To get started with some awesome free textmode/pixel fonts that work well with `p5.asciify`, make sure to check out the [`Resources`](https://github.com/humanbydefinition/p5.asciify/wiki/03_Resources) section for a list of recommended fonts.
 
