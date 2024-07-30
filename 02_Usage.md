@@ -48,6 +48,7 @@ function draw() {
   torus(200, 50);
 }
 ```
+[`run inside the p5.js web editor`](https://editor.p5js.org/humanbydefinition/sketches/bic5vh15-)
 
 <hr/>
 
@@ -141,6 +142,7 @@ function setup() {
     }
 });
 }
+[`run inside the p5.js web editor`](https://editor.p5js.org/humanbydefinition/sketches/N6N33RIZe)
 
 function draw() {
   background(0);
@@ -230,6 +232,7 @@ function draw() {
   chromaticAberrationEffect.angle = frameCount;
 }
 ```
+[`run inside the p5.js web editor`](https://editor.p5js.org/humanbydefinition/sketches/IKghllu_B)
 
 <hr/>
 
@@ -284,6 +287,7 @@ function draw() {
   }
 }
 ```
+[`run inside the p5.js web editor`](https://editor.p5js.org/humanbydefinition/sketches/B4vX1YBVD)
 
 <hr/>
 
@@ -346,6 +350,7 @@ function draw() {
 
 }
 ```
+[`run inside the p5.js web editor`](https://editor.p5js.org/humanbydefinition/sketches/fuL1gR1JN);
 
 <hr/>
 
