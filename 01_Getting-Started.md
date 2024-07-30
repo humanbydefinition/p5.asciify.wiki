@@ -1,5 +1,8 @@
 This guide will help you get started with `p5.asciify` by showing you how to install the library and use it in your [`p5.js`](https://p5js.org/) projects.
 
+>[!NOTE]
+> If you already read through the whole [`README`](https://github.com/humanbydefinition/p5.asciify/blob/main/README.md) of this repository, there's nothing new to find here.
+
 ## Prerequisites
 
 - `p5.asciify` requires [`p5.js`](https://p5js.org/) version `1.8.0` or higher to work. 
