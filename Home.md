@@ -53,7 +53,7 @@ Both edge-based and brightness-based ASCII conversions have these parameters. Ho
 | Setting          | Description                                                                                          |
 |------------------|------------------------------------------------------------------------------------------------------|
 | **`sobelThreshold`** | The threshold used for the Sobel edge detection algorithm.                                           |
-| **`sampleThreshold`** | The threshold used for sampling the sobel framebuffer to a smaller size.
+| **`sampleThreshold`** | The threshold used for sampling the sobel filter output to a smaller size.
 
 ### Pre- and Post-Effect Shaders
 
