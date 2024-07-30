@@ -59,7 +59,7 @@ Both edge-based and brightness-based ASCII conversions have these parameters. Ho
 
 To apply effects before and after the ASCII conversion, `p5.asciify` provides a set of effect shaders that can be called anywhere inside the sketches `setup()` function and `draw()` loop. Each effect shader has its own set of parameters that can be adjusted freely, allowing for a wide range of visual effects to be applied before and after the ASCII conversion.
 
-#### Currently available effect shaders:
+#### Currently available effect shaders
 | Effect                | Description                                                                                          |
 |-----------------------|-------------------------------------------------------------------------------------------------|
 | **`brightness`**        | Adjusts the brightness of the image.                                                                 |
