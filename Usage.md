@@ -91,7 +91,7 @@ Shared settings for both edge- and brightness-based ASCII conversion.
 | `invertMode`          | `boolean` | `false`    | A boolean value indicating whether the background and character color should swap.                                                                                                    |
 | `rotationAngle`       | `number`  | `0`        | The angle of rotation in degrees, which is applied to all characters from the brightness-based ASCII conversion.                                                                                                    |
 
-**`edge` options:**  
+#### **`edge` options:**  
 
 The edge-based ASCII conversion settings include all the brightness-based settings seen above indipendently, as well as the following additional options:
 
