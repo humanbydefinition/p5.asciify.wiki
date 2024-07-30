@@ -350,7 +350,7 @@ function draw() {
 
 }
 ```
-[`run inside the p5.js web editor`](https://editor.p5js.org/humanbydefinition/sketches/fuL1gR1JN);
+[`run inside the p5.js web editor`](https://editor.p5js.org/humanbydefinition/sketches/fuL1gR1JN)
 
 <hr/>
 
