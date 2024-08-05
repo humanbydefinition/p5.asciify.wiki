@@ -176,7 +176,7 @@ Adds an effect shader to the pre- or post-ASCII rendering pipeline.
 
 | Function  | Usable? |
 |-----------|-----------|
-| `preload()` | ✗       |
+| `preload()` | ✓       |
 | `setup()`   | ✓       |
 | `draw()`    | ✓       |
 
@@ -250,7 +250,7 @@ Removes an effect shader from the pre- or post-ASCII rendering pipeline. If the 
 
 | Function  | Usable? |
 |-----------|-----------|
-| `preload()` | ✗       |
+| `preload()` | ✓       |
 | `setup()`   | ✓       |
 | `draw()`    | ✓       |
 
@@ -306,7 +306,7 @@ Swaps the positions of two effect shaders in the pre- and post-ASCII rendering p
 
 | Function  | Usable? |
 |-----------|-----------|
-| `preload()` | ✗       |
+| `preload()` | ✓       |
 | `setup()`   | ✓       |
 | `draw()`    | ✓       |
 
