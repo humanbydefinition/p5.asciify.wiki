@@ -1,5 +1,10 @@
 Similar to [`p5.js`](https://p5js.org/), `p5.asciify` provides global functions that can be used within the sketches `preload()`, `setup()`, and `draw()` functions to customize the ASCII conversion and apply various effects during setup or runtime.
 
+> [!NOTE]
+> All examples given here use p5.js global mode, but can be applied to instance mode as well. 
+>
+> Check out the `Instance mode` section in the [`README`](https://github.com/humanbydefinition/p5.asciify/tree/main?tab=readme-ov-file#instance-mode) or the [`Getting Started`](https://github.com/humanbydefinition/p5.asciify/wiki/01_Getting-Started#instance-mode) page of the Wiki to learn how to apply the functionality provided by `p5.asciify` to instance mode.
+
 <hr/>
 
 ### `loadAsciiFont()`
