@@ -66,6 +66,10 @@ All ASCII conversion layers individually have the following settings:
 | **`renderMode`**   | The method used for the ASCII conversion.                                                           |
 | **`characters`**   | The characters used for the ASCII conversion.                                                       |
 
+### Layer 3: Gradient/pattern-based conversion settings
+
+No additional settings are available for this layer.
+
 ### Layer 3: Edge-based conversion settings
 
 | Setting          | Description                                                                                          |
